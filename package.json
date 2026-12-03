@@ -1,0 +1,12 @@
+{
+  "name": "kodaro-agency",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "dependencies": {
+    "@fontsource-variable/urbanist": "^5",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
